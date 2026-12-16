@@ -1,0 +1,8 @@
+﻿saved_distilbert_task4/
+tmp_task4_distilbert/
+*.pt
+*.joblib
+*.zip
+glove.6B*
+__pycache__/
+.env
